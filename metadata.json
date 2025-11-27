@@ -1,0 +1,7 @@
+{
+  "name": "NeoVault",
+  "description": "A secure, locally-stored password manager with a soothing Neo-Brutalist aesthetic. Your data never leaves your device.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
